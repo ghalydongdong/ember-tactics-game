@@ -1,8 +1,11 @@
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/ghalydongdong/ember-tactics-game/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/ghalydongdong/ember-tactics-game/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+
+Built for the [make.fun bounty](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600).
+
 # Ember Banner — turn-based tactics
 
-![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
-![rank](https://make.fun/badge/ghalydongdong/ember-tactics-game/rank.svg)
-![reward](https://make.fun/badge/ghalydongdong/ember-tactics-game/reward.svg)
 
 An original canvas tactics skirmish: a 10x8 terrain grid, four banner units with move/attack ranges and damage previews, a speed turn order, and an enemy raiding force with its own AI turn.
 
